@@ -3,7 +3,8 @@ name: Build BLACK CLIENT
 on:
   workflow_dispatch:
   push:
-    branches: [ main ]
+    branches:
+      - main
 
 jobs:
   build:
@@ -20,9 +21,9 @@ jobs:
           java-version: '21'
 
       - name: Set up Gradle
-  uses: gradle/actions/setup-gradle@v4
-  with:
-    gradle-version: '9.2.1'
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.2.1'
 
       - name: Build mod
         run: gradle build --no-daemon
