@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "blackclient",
+  "version": "${version}",
+  "name": "BLACK CLIENT",
+  "description": "A dark, minimal PvP-style HUD client.",
+  "authors": ["BLACK"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.blackclient.BlackClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
